@@ -1,0 +1,1 @@
+const a=document.getElementById('a'),b=document.getElementById('b'),gate=document.getElementById('gate'),out=document.getElementById('out');function update(){const x=+a.checked,y=+b.checked;const ops={AND:x&y,OR:x|y,NAND:1-(x&y),NOR:1-(x|y),XOR:x^y};out.textContent=ops[gate.value]}[a,b,gate].forEach(el=>el.addEventListener('change',update));update();
